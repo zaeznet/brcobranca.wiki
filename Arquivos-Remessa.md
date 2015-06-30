@@ -51,7 +51,8 @@ remessa = bradesco.gera_arquivo
 
 Após criar a remessa, em um controller, você pode disponibilizar o download ao usuário:
 ```ruby
-send_data bradesco.gera_arquivo, :content_type => 'text/plain', :filename => "remessa.txt"
+send_data bradesco.gera_arquivo, :content_type => 'text/plain', 
+                                 :filename => "remessa.txt"
 ```
 
 Ou então, salvar como um arquivo:
