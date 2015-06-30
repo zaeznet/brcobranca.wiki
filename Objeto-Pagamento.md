@@ -28,4 +28,4 @@ Para cada remessa, pode ter vários pagamentos, cada um representando um título
 * valor a ser concedido de desconto;
 * código do desconto (para CNAB240);
 * valor do IOF;
-* valor do abatimento
+* valor do abatimento.
