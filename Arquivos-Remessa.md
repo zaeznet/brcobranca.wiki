@@ -7,15 +7,17 @@ Os arquivos remessa disponíveis são:
 * Itaú (CNAB400);
 * Bradesco (CNAB400).
 
+Obs: os arquivos não foram homologados (enviados para teste) pelos bancos correspondentes, mas foram implementados de acordo com a documentação dos mesmos.
+
 ## Utilização
 
-### Inicialização
+#### Inicialização
 
 Para utilizá-los, crie uma nova instância do banco desejado (exe. `Brcobranca::Remessa::Cnab400::Itau.new`), podendo passar um hash as informações.
 Para cada arquivo remessa, é necessário ao menos um objeto `Brcobranca::Remessa::Pagamento` (que deve ser incluído no atributo `pagamentos` da instância). Este objeto guarda as informações do título (boleto) como o valor, a data de vencimento e as informações do sacado ([veja mais sobre](https://github.com/zaeznet/brcobranca/wiki/Objeto-Pagamento)).
 Um arquivo remessa pode ter quantos pagamentos forem necessários.
 
-# Geração
+#### Geração
 
 Para gerar o arquivo remessa, chame o método `gera_arquivo` da instância. O método retornará uma `String` com os registros (header, trailer, etc) e as quebras de linha.
 
