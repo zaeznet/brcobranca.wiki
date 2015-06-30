@@ -12,7 +12,7 @@ Os arquivos remessa disponíveis são:
 ### Inicialização
 
 Para utilizá-los, crie uma nova instância do banco desejado (exe. `Brcobranca::Remessa::Cnab400::Itau.new`), podendo passar um hash as informações.
-Para cada arquivo remessa, é necessário ao menos um objeto `Brcobranca::Remessa::Pagamento` (que deve ser incluído no atributo `pagamentos` da instância). Este objeto guarda as informações do título (boleto) como o valor, a data de vencimento e as informações do sacado.
+Para cada arquivo remessa, é necessário ao menos um objeto `Brcobranca::Remessa::Pagamento` (que deve ser incluído no atributo `pagamentos` da instância). Este objeto guarda as informações do título (boleto) como o valor, a data de vencimento e as informações do sacado ([veja mais sobre](https://github.com/zaeznet/brcobranca/wiki/Brcobranca::Remessa::Pagamento)).
 Um arquivo remessa pode ter quantos pagamentos forem necessários.
 
 # Geração
